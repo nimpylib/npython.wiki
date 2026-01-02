@@ -8,7 +8,7 @@
 - [ ] type hint
 - [ ] `**kw` in def
 - [ ] `/`, `*` in def (positional-only, keyword-only arguments)
-- [ ] `f(k=v)` (call with keyword)
+- [ ] call non-builtin function with keyword `f(k=v)`
 - [ ] `*seq`  `**kw` (unpack)
 - [ ] try-else
 - [ ] for-else
