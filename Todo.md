@@ -1,7 +1,7 @@
 
 ## syntax
 - [ ] with
-- [ ] lambda
+- [x] lambda
 - [ ] decoration for class
 - [ ] inline if (conditional expression)
 - [ ]  `:=` (Walrus Operator)
@@ -13,7 +13,7 @@
 - [ ] try-else
 - [ ] for-else
 - [ ] raise-from
-- [ ] f-string (`__format__`)
+- [x] f-string (`__format__`)
 - [ ] `async` (coroutine, async\_generator)
 - [ ] `yield`, generator comprehension
 
