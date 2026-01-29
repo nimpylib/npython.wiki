@@ -3,13 +3,13 @@
 - [ ] with
 - [x] lambda
 - [ ] decoration for class
-- [ ] inline if (conditional expression)
+- [x] inline if (conditional expression)
 - [ ]  `:=` (Walrus Operator)
 - [ ] type hint
 - [ ] `**kw` in def
 - [ ] `/`, `*` in def (positional-only, keyword-only arguments)
 - [ ] call non-builtin function with keyword `f(k=v)`
-- [ ] `*seq`  `**kw` (unpack)
+- [ ] unpack via `*seq`  `**kw`
 - [ ] try-else
 - [ ] for-else
 - [ ] raise-from
@@ -19,15 +19,14 @@
 
 ## system
 - [ ] eval, exec
-- [ ] builtin methods of str, bytes, etc
+- [ ] add missing builtin methods of str, bytes, etc
 - [ ] multi herit
 - [ ] isinstance, issubclass
 - [ ] super
-- [ ] some builtin functions like 
 - [ ] complex
 - [ ] memoryview (pybuffer)
 - [ ] doc-string (help)
-- [ ] import system
+- [ ] import package, pyc
 - [ ] stdlibs
 
 ## further
