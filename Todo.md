@@ -18,7 +18,9 @@
 - [ ] `yield`, generator comprehension
 
 ## system
-- [ ] eval, exec
+- [x] eval, exec, globals
+- [x] locals that returns dict
+- [ ] locals that returns proxy
 - [ ] add missing builtin methods of str, bytes, etc
 - [ ] multi herit
 - [ ] isinstance, issubclass
